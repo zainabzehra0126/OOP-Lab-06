@@ -66,7 +66,7 @@ class GraduateStudent: public Student, public Teacher{
 		}
 };
 
-int main() {
+int main(){
 
     GraduateStudent graduate_student1("Zainab", 19, 126, "A", "OOP", 2311);
     graduate_student1.display_GraduateStudent();
